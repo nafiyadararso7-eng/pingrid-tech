@@ -1,3 +1,4 @@
-# Welcome to your Lovable project
+# pingrid-tech
 
-TODO: Document your project here
+Welcome to your project
+company portfolio
